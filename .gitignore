@@ -1,0 +1,6 @@
+# Installers are too big for GitHub (100 MB limit): use a GitHub Release
+*.exe
+
+# Secrets
+.env
+.env.*
